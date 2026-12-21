@@ -75,8 +75,8 @@ jobs:
         run: |
           # As phpbb-extensions/test-framework does: Composer 2.9 otherwise
           # refuses some of the packages phpBB 3.3 has locked
-          php ../composer.phar config audit.block-insecure false
-          php ../composer.phar require "phpbb/epv:$EPV_BRANCH" --dev --no-interaction --ignore-platform-reqs
+          php ../composer config audit.block-insecure false
+          php ../composer require "phpbb/epv:$EPV_BRANCH" --dev --no-interaction --ignore-platform-reqs
 
       - name: Run EPV
         working-directory: ./phpBB3
